@@ -1,0 +1,53 @@
+@import "tailwindcss";
+:root{color-scheme:dark;background:#060a14;color:#f4f7ff;font-family:Inter,"Segoe UI",sans-serif;scroll-behavior:smooth;scroll-padding-top:75px}
+body{background:radial-gradient(ellipse 48% 530px at 76% 345px,#19265c88,transparent)}
+.wrap{width:min(1140px,90%);margin:auto}
+header{position:sticky;top:0;background:#060a14ed;backdrop-filter:blur(16px);z-index:5;border-bottom:1px solid #20283c}
+header .wrap{height:74px}
+.brand,nav,.button,.repo,.row,.skill h3,.status{display:flex;align-items:center}
+.brand{font:bold 19px monospace;letter-spacing:-1px}
+.brand svg,.skill svg{color:#719eff;margin-right:6px;flex-shrink:0}
+.brand span,small{color:#89afff}
+nav{gap:clamp(14px,2.5vw,36px);font-size:14px}
+nav,footer,.hero a[aria-label]{color:#bec9df}
+a,button,.panel{transition:.22s}
+a:hover{color:#90bbff}
+button{cursor:pointer}
+.button,.filter{width:fit-content;border:1px solid #37445f;border-radius:10px;padding:14px 20px;gap:10px;font-weight:600;font-size:14px;background:#10182b}
+.button:hover,.filter:hover,.project:hover{border-color:#698cfd;transform:translateY(-3px)}
+.primary,.filter[aria-pressed=true]{background:linear-gradient(115deg,#225ee3,#6243d8);border-color:#678aff;color:white;box-shadow:0 6px 28px #2455fd26}
+.compact,.filter{padding:10px 15px;font-size:13px}
+section{border-bottom:1px solid #20283c;padding:clamp(48px,6vw,85px) 0}
+.hero{min-height:clamp(570px,75vh,760px);padding:48px 0}
+.hero>svg{width:100%;max-width:530px;margin:auto}
+.glow{filter:drop-shadow(0 0 6px #528eff)}
+small{font:600 12px/1.6 monospace;letter-spacing:1.6px;text-transform:uppercase}
+.status{gap:10px;text-transform:none;letter-spacing:.4px;color:#cad6ef}
+.status i{width:8px;height:8px;background:#59eec0;box-shadow:0 0 14px #3deebe;border-radius:50%}
+h1{font-size:clamp(42px,7vw,92px);font-weight:750;letter-spacing:-.065em;line-height:1.07;margin:22px 0 12px}
+h1 span{background:linear-gradient(105deg,#559eff,#a97aff);color:transparent;background-clip:text}
+h2{font-size:clamp(32px,4vw,50px);font-weight:650;line-height:1.14;letter-spacing:-.045em;margin:10px 0 32px}
+.hero h2{font-size:clamp(23px,2.8vw,36px);margin:0 0 16px}
+p{color:#acbad1;line-height:1.75;margin:0 0 22px;max-width:62ch}
+.hero p{margin:22px 0 28px;max-width:49ch;font-size:17px}
+.panel{padding:26px;border:1px solid #26314b;border-radius:18px;background:linear-gradient(135deg,#111b31,#0b101e)}
+.badge{display:grid;place-content:center;text-align:center;width:96px;height:106px;background:linear-gradient(135deg,#428aff,#352a99);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);font:bold 24px monospace;margin-bottom:18px}
+.badge span{font-size:11px}
+h3{font-size:21px;line-height:1.3;font-weight:600;letter-spacing:-.025em;margin:10px 0 14px}
+.skill,.row{border-top:1px solid #20283c;padding:22px 0;gap:14px;overflow-wrap:anywhere}
+.skill{display:grid;align-items:start}
+.skill h3,.skill p{margin:0;gap:8px}
+.skill h3{font-size:17px}
+.tag,.diagram span{font:12px/1.6 monospace;background:#121d33;color:#c2d4f7;border-radius:6px;padding:5px 9px}
+.project{display:flex;flex-direction:column;padding:21px}
+.project p{font-size:15px}
+.project .repo{margin-top:auto}
+.repo{gap:8px;padding-top:24px;font-size:14px;font-weight:600}
+a.repo{color:#8db5ff}
+.diagram{display:flex;justify-content:center;align-items:center;background:radial-gradient(#334368 1px,transparent 1px) 0 0/14px 14px,#090f20;height:108px;border-radius:12px;margin-bottom:22px}
+.diagram span{position:relative;border:1px solid #526ee5;padding:6px;font-size:11px}
+.diagram span+span{margin-left:16px;border-color:#8961eb}
+.diagram span+span:before{content:'→';position:absolute;left:-16px;color:#91abff}
+@media(min-width:768px){.skill{grid-template-columns:32% 1fr}}
+@media(max-width:767px){nav{display:none}nav.shown{display:grid;position:absolute;top:100%;left:0;width:100%;background:#10182b;padding:24px 5%;gap:20px}.compact{margin-left:auto;margin-right:12px;padding:9px}.hero{gap:15px}.hero>svg{max-width:355px}h1{font-size:13vw}.hero .button{padding:12px;font-size:13px}.brand{font-size:16px}.project{padding:15px}.row{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
