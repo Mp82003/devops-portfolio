@@ -9,7 +9,7 @@ const github='https://github.com/Mp82003'
 const email='muskanpatel08082003@gmail.com'
 const links=[[Github,'GitHub',github],[Linkedin,'LinkedIn','https://www.linkedin.com/in/muskan-patel-1308842a6/'],[Mail,'Email','mailto:'+email]]
 function Socials(){return <div className="flex gap-5">{links.map(([Icon,label,url])=><a href={url} aria-label={label} key={label}><Icon size={21}/></a>)}</div>}
-function Resume(){return <a className="button" download href="/Muskan-Patel.pdf"><Download size={17}/>Download Resume</a>}
+function Resume(){return <a className="button" download href="./Muskan-Patel.pdf"><Download size={17}/>Download Resume</a>}
 function Header(){
  const [open,set]=useState(false)
  return <header onKeyDown={e=>e.key==='Escape'&&set(false)}><div className="wrap flex justify-between items-center">

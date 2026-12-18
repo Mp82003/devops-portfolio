@@ -1,5 +1,7 @@
 # Muskan Patel | Cloud & DevOps Engineer
 
+**[Open the live portfolio ↗](https://mp82003.github.io/devops-portfolio/)**
+
 A React and Vite portfolio featuring nine projects, AWS certification, a GitHub activity feed and a downloadable résumé.
 
 ## Local development
@@ -15,5 +17,4 @@ Run `pnpm build` to generate dist, then `pnpm preview` to check the production b
 
 - Replace public/Muskan-Patel.pdf with the updated PDF using the same filename.
 - Edit data.js for skills and projects, main.jsx for profile details, and style.css for styling.
-- Rebuild and redeploy after changes. This repository is separate from the hosted preview.
-- Review contact details in the PDF before making the repository public.
+- Push to main to automatically rebuild and publish on GitHub Pages. Review contact details before uploading a replacement PDF.
